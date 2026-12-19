@@ -1,0 +1,92 @@
+{
+  "language": "python",
+  "version": "1.0",
+  "canvas": {
+    "width": 1200,
+    "height": 700
+  },
+  "components": [
+    {
+      "type": "esp32cam",
+      "uid": "scm-camera-01",
+      "x": 540,
+      "y": 24,
+      "value": "ESP32-CAM",
+      "color": "blue"
+    },
+    {
+      "type": "zone",
+      "uid": "zone-a",
+      "x": 24,
+      "y": 172,
+      "width": 350,
+      "height": 210,
+      "value": "A|Jalan raya dan trotoar",
+      "color": "green"
+    },
+    {
+      "type": "zone",
+      "uid": "zone-b",
+      "x": 424,
+      "y": 172,
+      "width": 350,
+      "height": 210,
+      "value": "B|Taman kota",
+      "color": "green"
+    },
+    {
+      "type": "zone",
+      "uid": "zone-c",
+      "x": 824,
+      "y": 172,
+      "width": 350,
+      "height": 210,
+      "value": "C|Permukiman",
+      "color": "green"
+    },
+    {
+      "type": "zone",
+      "uid": "zone-d",
+      "x": 224,
+      "y": 432,
+      "width": 350,
+      "height": 210,
+      "value": "D|Gedung",
+      "color": "green"
+    },
+    {
+      "type": "zone",
+      "uid": "zone-e",
+      "x": 624,
+      "y": 432,
+      "width": 350,
+      "height": 210,
+      "value": "E|Fasilitas umum",
+      "color": "green"
+    }
+  ],
+  "wires": [],
+  "code": "# Smart City Miniature: kirim foto berkala ke POST /api/captures/{zona}\n# Unggah foto kondisi bersih pertama kali ke POST /api/zones/{zona}/baseline\n# Zona: A jalan/trotoar, B taman, C permukiman, D gedung, E fasilitas umum\n",
+  "zones": [
+    {
+      "id": "A",
+      "name": "Jalan raya dan trotoar"
+    },
+    {
+      "id": "B",
+      "name": "Taman kota"
+    },
+    {
+      "id": "C",
+      "name": "Permukiman"
+    },
+    {
+      "id": "D",
+      "name": "Gedung"
+    },
+    {
+      "id": "E",
+      "name": "Fasilitas umum"
+    }
+  ]
+}
